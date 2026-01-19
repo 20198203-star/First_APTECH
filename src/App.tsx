@@ -1,5 +1,5 @@
 import './App.css'
-import Test from './test'
+import Test from './Test'
 import Footer from './Footer'
 
 function App() {
